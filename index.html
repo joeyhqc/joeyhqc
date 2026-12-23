@@ -18,7 +18,7 @@
       <p class="pixel intro-small">PRESS START</p>
       <h1 class="pixel intro-logo">joeyhqc<span>.</span></h1>
       <p class="intro-sub">A WORLD BUILT BLOCK BY BLOCK</p>
-      <button class="start-button pixel" id="start-button">ENTER WITHOUT MUSIC <span>↵</span></button>
+      <button class="start-button pixel" id="start-button">VISIT THE WORLD <span>↵</span></button>
       <p class="intro-hint">MINECRAFT PROFILE / 001</p>
     </div>
     <div class="intro-version pixel">JAVA EDITION · PORTFOLIO WORLD</div>
@@ -39,25 +39,34 @@
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
   </header>
 
+  <aside class="music-player" aria-label="Music controls">
+    <div class="music-now-playing"><span class="music-equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div class="music-track-text"><small>NOW PLAYING</small><strong id="music-track-title">All Falls Down</strong><span id="music-track-artist">Kanye West</span></div></div>
+    <label class="music-volume-row" for="music-volume"><span>VOLUME</span><input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.45"><output id="music-volume-value">45%</output></label>
+    <div class="music-buttons"><button type="button" id="mute-music" class="music-button">MUTE MUSIC</button><button type="button" id="next-song" class="music-button music-next">NEXT SONG »</button></div>
+    <p class="music-status" id="music-status">ADD YOUR PERMITTED MP3 FILES IN assets/music</p>
+  </aside>
+  <audio id="site-audio" preload="none"></audio>
+
   <main>
     <section class="hero" id="home">
-      <img class="hero-background scene-image" src="https://staticg.sportskeeda.com/editor/2024/02/36a54-17085753523284-1920.jpg" alt="Minecraft plains village" fetchpriority="high">
+      <img class="hero-background scene-image" src="assets/village-plains.png" alt="Minecraft plains village" fetchpriority="high">
       <div class="fallback-village" aria-hidden="true">
         <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
         <div class="hill hill-back"></div><div class="house house-one"></div><div class="house house-two"></div><div class="house house-three"></div>
         <div class="village-ground"></div><div class="path"></div>
         <div class="villager villager-one"><i></i></div><div class="villager villager-two"><i></i></div><div class="villager villager-three"><i></i></div>
       </div>
+      <div class="village-npcs" aria-hidden="true">
+        <span class="npc-walker walker-one"><img src="assets/villager-sprite.png" alt=""></span>
+        <span class="npc-walker walker-two"><img src="assets/villager-sprite.png" alt=""></span>
+        <span class="npc-walker walker-three"><img src="assets/villager-sprite.png" alt=""></span>
+        <span class="iron-golem"><img src="assets/iron-golem-sprite.png" alt=""></span>
+      </div>
       <div class="hero-vignette"></div>
       <div class="hero-copy">
-        <p class="tiny-label pixel"><span class="tiny-square"></span> PLAYER PROFILE <span class="tiny-divider">/</span> 001</p>
+        <p class="tiny-label pixel"><span class="tiny-square"></span> WELCOME TO MY WORLD <span class="tiny-divider">/</span> 001</p>
         <h1 class="pixel">JOEY<span>HQC</span></h1>
-        <p class="hero-role pixel">MINECRAFT DEVELOPER <b>·</b> SERVER CREATOR</p>
-        <p class="hero-description">Building Minecraft projects, experimenting with plugins<br class="desktop-only"> and creating new ways to play.</p>
-        <div class="hero-actions">
-          <a class="button button-solid pixel" href="#about">EXPLORE PROFILE <b>↘</b></a>
-          <a class="button button-ghost pixel" href="#projects">VIEW PROJECTS</a>
-        </div>
+        <p class="hero-role pixel">MINECRAFT DEVELOPER <b>·</b> JAVA / SKRIPT</p>
       </div>
 
       <div class="character-zone">
@@ -99,7 +108,7 @@
     </section>
 
     <section class="mine-world" id="about">
-      <img class="mine-background scene-image" src="https://t.ctcdn.com.br/l8XBOrmw4RFLTa_iyTmDwq-O1PA%3D/1024x0/smart/filters%3Aformat%28webp%29/i574084.jpeg" alt="Minecraft cave with diamond and redstone ore" loading="lazy">
+      <img class="mine-background scene-image" src="assets/ore-mine.png" alt="Minecraft cave with diamond and redstone ore" loading="lazy">
       <div class="mine-shade"></div>
       <div class="content-shell">
         <div class="section-topline"><span class="pixel section-number">01 <i>/</i> PROFILE</span><span class="section-coordinate">UNDERGROUND · LEVEL -24</span></div>
@@ -137,8 +146,8 @@
 
         <div class="section-topline section-topline-spaced"><span class="pixel section-number">04 <i>/</i> GALLERY</span><span class="section-coordinate">SCREENSHOTS & NOTES</span></div>
         <div class="gallery-grid">
-          <figure><img src="https://staticg.sportskeeda.com/editor/2024/02/36a54-17085753523284-1920.jpg" alt="Minecraft plains village screenshot" loading="lazy"><figcaption><span>OVERWORLD</span><small>PLAINS VILLAGE</small></figcaption></figure>
-          <figure><img src="https://t.ctcdn.com.br/l8XBOrmw4RFLTa_iyTmDwq-O1PA%3D/1024x0/smart/filters%3Aformat%28webp%29/i574084.jpeg" alt="Minecraft diamond and redstone cave screenshot" loading="lazy"><figcaption><span>UNDERGROUND</span><small>ORE CAVE</small></figcaption></figure>
+          <figure><img src="assets/village-plains.png" alt="Minecraft plains village screenshot" loading="lazy"><figcaption><span>OVERWORLD</span><small>PLAINS VILLAGE</small></figcaption></figure>
+          <figure><img src="assets/ore-mine.png" alt="Minecraft diamond and redstone cave screenshot" loading="lazy"><figcaption><span>UNDERGROUND</span><small>ORE CAVE</small></figcaption></figure>
           <figure class="gallery-placeholder"><div class="gallery-plus pixel">+</div><figcaption><span>YOUR BUILDS</span><small>MORE SCREENSHOTS SOON</small></figcaption></figure>
         </div>
 

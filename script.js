@@ -9,6 +9,8 @@ const navLinks = [...document.querySelectorAll('.main-nav a')];
 startButton.addEventListener('click', () => {
   intro.classList.add('entered');
   document.body.classList.add('world-entered');
+  // User gesture allows the browser to attempt audio playback. Audio files are user-supplied.
+  loadTrack(0, true);
   setTimeout(() => { intro.remove(); }, 650);
 });
 
@@ -24,7 +26,11 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 function updateProgress() {
   const max = document.documentElement.scrollHeight - window.innerHeight;
-  progressBar.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+  const progress = max > 0 ? window.scrollY / max : 0;
+  progressBar.style.width = `${progress * 100}%`;
+  // Barely-visible background softness during the descent; text and sprites remain crisp.
+  const blur = Math.min(0.42, 0.12 + progress * 0.30);
+  document.documentElement.style.setProperty('--scroll-blur', `${blur.toFixed(2)}px`);
 }
 window.addEventListener('scroll', updateProgress, { passive: true });
 updateProgress();
@@ -125,4 +131,72 @@ document.getElementById('reset-build').addEventListener('click', () => {
   cells.forEach(cell => { delete cell.dataset.block; cell.classList.remove('filled'); });
   cells.forEach((cell, index) => cell.setAttribute('aria-label', `Build slot ${index + 1}, empty`));
   updateBlockCount();
+});
+
+
+// Music controls. The site includes playlist metadata and controls, not copyrighted recordings.
+const audioPlayer = document.getElementById('site-audio');
+const trackTitle = document.getElementById('music-track-title');
+const trackArtist = document.getElementById('music-track-artist');
+const musicStatus = document.getElementById('music-status');
+const muteButton = document.getElementById('mute-music');
+const nextButton = document.getElementById('next-song');
+const volumeSlider = document.getElementById('music-volume');
+const volumeValue = document.getElementById('music-volume-value');
+const musicPanel = document.querySelector('.music-player');
+const playlist = [
+  { title: 'All Falls Down', artist: 'Kanye West', src: 'assets/music/01-all-falls-down.mp3' },
+  { title: 'Leave You Alone', artist: 'Jeezy & Ne-Yo', src: 'assets/music/02-leave-you-alone.mp3' },
+  { title: 'Stay Schemin', artist: 'Rick Ross, French Montana & Drake', src: 'assets/music/03-stay-schemin.mp3' },
+  { title: 'Un-Thinkable', artist: 'Alicia Keys', src: 'assets/music/04-un-thinkable.mp3' }
+];
+let trackIndex = 0;
+let isMuted = false;
+let attemptedPlayback = false;
+audioPlayer.volume = Number(volumeSlider.value);
+
+function showTrack(index) {
+  const track = playlist[index];
+  trackTitle.textContent = track.title;
+  trackArtist.textContent = track.artist;
+  audioPlayer.src = track.src;
+  audioPlayer.load();
+  musicStatus.textContent = `FILE: ${track.src}`;
+}
+
+async function loadTrack(index, autoplay = false) {
+  trackIndex = (index + playlist.length) % playlist.length;
+  showTrack(trackIndex);
+  if (!autoplay) return;
+  attemptedPlayback = true;
+  try {
+    await audioPlayer.play();
+    musicStatus.textContent = 'PLAYING';
+  } catch (error) {
+    musicStatus.textContent = `ADD ${playlist[trackIndex].src} TO THE assets/music FOLDER`;
+  }
+}
+
+showTrack(trackIndex);
+muteButton.addEventListener('click', () => {
+  isMuted = !isMuted;
+  audioPlayer.muted = isMuted;
+  muteButton.textContent = isMuted ? 'UNMUTE MUSIC' : 'MUTE MUSIC';
+  musicPanel.classList.toggle('is-muted', isMuted);
+  musicStatus.textContent = isMuted ? 'MUSIC MUTED' : (audioPlayer.paused ? 'PRESS VISIT TO START MUSIC' : 'PLAYING');
+});
+volumeSlider.addEventListener('input', () => {
+  audioPlayer.volume = Number(volumeSlider.value);
+  volumeValue.textContent = `${Math.round(audioPlayer.volume * 100)}%`;
+  if (audioPlayer.volume > 0 && isMuted) {
+    isMuted = false;
+    audioPlayer.muted = false;
+    muteButton.textContent = 'MUTE MUSIC';
+    musicPanel.classList.remove('is-muted');
+  }
+});
+nextButton.addEventListener('click', () => loadTrack(trackIndex + 1, true));
+audioPlayer.addEventListener('ended', () => loadTrack(trackIndex + 1, true));
+audioPlayer.addEventListener('error', () => {
+  if (attemptedPlayback) musicStatus.textContent = `MISSING FILE — ADD ${playlist[trackIndex].src}`;
 });

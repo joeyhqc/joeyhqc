@@ -14,12 +14,12 @@ This is a static GitHub Pages website inspired by the structure and interaction 
 
 ## Included features
 
-- Start screen with a **PRESS START** button (no music).
+- A **VISIT THE WORLD** start screen that reveals the village home scene.
 - Fixed HOME / ABOUT / ROLES / PROJECTS / FUN / CONTACT navigation.
 - Three-character home lineup: Wemmbu on the left, Joeyhqc in the middle, FlameFrags on the right, each on a beacon-style platform.
 - Wemmbu and FlameFrags 3D skin previews use the NameMC skin IDs below. Drag their cards to rotate the previews. If a 3D preview is blocked, a pixel fallback avatar is shown; the NameMC link opens the original skin page.
 - The Joeyhqc image you supplied is included in `assets/joey-character.png` and is displayed in the center.
-- Portfolio content over a softly blurred ore-cave image.
+- Portfolio content over a local 2D pixel-art ore mine with only a barely visible background blur.
 - Server list, plugin/project cards, skills, screenshot gallery, development log, and contact placeholders.
 - Interactive creative-mode block builder. Choose a hotbar block and click grid slots to place or remove blocks.
 - Black ORBIT ending.
@@ -33,7 +33,15 @@ Open `index.html` and replace the three `href="#contact"` links in the contact s
 
 - Wemmbu skin: https://namemc.com/skin/58c66a1b1ddc3eb5
 - FlameFrags skin: https://namemc.com/skin/1ca170cfe0e72712
-- Village screenshot: https://staticg.sportskeeda.com/editor/2024/02/36a54-17085753523284-1920.jpg
-- Ore-cave screenshot: https://t.ctcdn.com.br/l8XBOrmw4RFLTa_iyTmDwq-O1PA%3D/1024x0/smart/filters%3Aformat%28webp%29/i574084.jpeg
+- The village and cave artwork are hand-drawn pixel assets included in `assets/`.
 
-The NameMC renders, background screenshots and Google Fonts load from their original hosts, so they require an internet connection. If a background screenshot fails, the page still displays CSS-built blocky fallback scenery and all portfolio content.
+The NameMC character renders and Google Fonts load from their original hosts, so those parts require an internet connection. Local village and mine scenes work without external image hosts.
+
+
+## Latest world-scene update
+- The first scene now uses a local hand-drawn, 2D pixel-art plains village background.
+- Villagers walk in the background and an iron golem stands near the village.
+- The player trio appears over the village on animated beacon platforms. Wemmbu and FlameFrags are linked to their NameMC skin renderers.
+- The mine background is a local 2D pixel-art cave with stone, deepslate, granite, diorite, andesite, coal, iron, copper, gold, redstone, lapis, diamond, emerald, quartz and amethyst ore veins.
+- The transition blur is intentionally subtle and affects backgrounds only.
+- The music player includes volume, mute and next-song controls. It expects user-supplied audio files in `assets/music/`; commercial recordings are not bundled. See `assets/music/README.txt`.
