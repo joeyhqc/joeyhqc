@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b08">
+  <meta name="description" content="joeyhqc — Minecraft developer portfolio.">
+  <title>joeyhqc — Minecraft Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro-screen" id="intro-screen">
+    <div class="intro-scanlines" aria-hidden="true"></div>
+    <div class="intro-content">
+      <p class="pixel intro-small">PRESS START</p>
+      <h1 class="pixel intro-logo">joeyhqc<span>.</span></h1>
+      <p class="intro-sub">A WORLD BUILT BLOCK BY BLOCK</p>
+      <button class="start-button pixel" id="start-button">ENTER WITHOUT MUSIC <span>↵</span></button>
+      <p class="intro-hint">MINECRAFT PROFILE / 001</p>
+    </div>
+    <div class="intro-version pixel">JAVA EDITION · PORTFOLIO WORLD</div>
+  </div>
+
+  <div class="page-progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <header class="site-header">
+    <a class="wordmark pixel" href="#home">joeyhqc<span>.</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#roles">ROLES</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#fun">FUN</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="header-status"><i></i> ONLINE IN THE OVERWORLD</div>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-background scene-image" src="https://staticg.sportskeeda.com/editor/2024/02/36a54-17085753523284-1920.jpg" alt="Minecraft plains village" fetchpriority="high">
+      <div class="fallback-village" aria-hidden="true">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="hill hill-back"></div><div class="house house-one"></div><div class="house house-two"></div><div class="house house-three"></div>
+        <div class="village-ground"></div><div class="path"></div>
+        <div class="villager villager-one"><i></i></div><div class="villager villager-two"><i></i></div><div class="villager villager-three"><i></i></div>
+      </div>
+      <div class="hero-vignette"></div>
+      <div class="hero-copy">
+        <p class="tiny-label pixel"><span class="tiny-square"></span> PLAYER PROFILE <span class="tiny-divider">/</span> 001</p>
+        <h1 class="pixel">JOEY<span>HQC</span></h1>
+        <p class="hero-role pixel">MINECRAFT DEVELOPER <b>·</b> SERVER CREATOR</p>
+        <p class="hero-description">Building Minecraft projects, experimenting with plugins<br class="desktop-only"> and creating new ways to play.</p>
+        <div class="hero-actions">
+          <a class="button button-solid pixel" href="#about">EXPLORE PROFILE <b>↘</b></a>
+          <a class="button button-ghost pixel" href="#projects">VIEW PROJECTS</a>
+        </div>
+      </div>
+
+      <div class="character-zone">
+        <div class="scene-label pixel">THE OVERWORLD <span>Y: 064</span></div>
+        <div class="character-row">
+          <article class="character-card" data-character="wemmbu">
+            <div class="character-name pixel">WEMMBU</div>
+            <div class="character-subtitle">NAMEMC SKIN</div>
+            <div class="character-image-wrap">
+              <img class="skin-render" src="https://s.namemc.com/3d/skin/body.png?id=58c66a1b1ddc3eb5&amp;model=classic&amp;theta=30&amp;phi=21&amp;time=90&amp;width=600&amp;height=800" alt="Wemmbu's Minecraft skin" referrerpolicy="no-referrer">
+              <div class="avatar-fallback avatar-wemmbu" aria-hidden="true"><div class="avatar-head"><img src="https://s.namemc.com/2d/skin/face.png?id=58c66a1b1ddc3eb5&amp;scale=8" alt=""></div><div class="avatar-body"></div><div class="avatar-legs"><i></i><i></i></div></div>
+            </div>
+            <div class="beacon-platform"><i></i></div>
+            <a class="skin-source" href="https://namemc.com/skin/58c66a1b1ddc3eb5" target="_blank" rel="noreferrer">VIEW SKIN ↗</a>
+          </article>
+
+          <article class="character-card character-main" data-character="joeyhqc">
+            <div class="character-name pixel">JOEYHQC</div>
+            <div class="character-subtitle">PLAYER ONE</div>
+            <div class="character-image-wrap joey-wrap"><img class="joey-character" src="assets/joey-character.png" alt="Joeyhqc Minecraft character"></div>
+            <div class="beacon-platform beacon-main"><i></i></div>
+            <span class="skin-source own-label">THAT'S ME</span>
+          </article>
+
+          <article class="character-card" data-character="flamefrags">
+            <div class="character-name pixel">FLAMEFRAGGS</div>
+            <div class="character-subtitle">NAMEMC SKIN</div>
+            <div class="character-image-wrap">
+              <img class="skin-render" src="https://s.namemc.com/3d/skin/body.png?id=1ca170cfe0e72712&amp;model=classic&amp;theta=30&amp;phi=21&amp;time=90&amp;width=600&amp;height=800" alt="FlameFrags' Minecraft skin" referrerpolicy="no-referrer">
+              <div class="avatar-fallback avatar-flame" aria-hidden="true"><div class="avatar-head"><img src="https://s.namemc.com/2d/skin/face.png?id=1ca170cfe0e72712&amp;scale=8" alt=""></div><div class="avatar-body"></div><div class="avatar-legs"><i></i><i></i></div></div>
+            </div>
+            <div class="beacon-platform"><i></i></div>
+            <a class="skin-source" href="https://namemc.com/skin/1ca170cfe0e72712" target="_blank" rel="noreferrer">VIEW SKIN ↗</a>
+          </article>
+        </div>
+        <div class="scene-controls pixel"><span>DRAG THE SIDE PLAYERS TO ROTATE</span><b>SCROLL TO DESCEND ↓</b></div>
+      </div>
+      <div class="hero-footer pixel"><span>PLAINS BIOME</span><span>X: 128 <i>/</i> Z: -042</span><span>WORLD 01</span></div>
+    </section>
+
+    <section class="mine-world" id="about">
+      <img class="mine-background scene-image" src="https://t.ctcdn.com.br/l8XBOrmw4RFLTa_iyTmDwq-O1PA%3D/1024x0/smart/filters%3Aformat%28webp%29/i574084.jpeg" alt="Minecraft cave with diamond and redstone ore" loading="lazy">
+      <div class="mine-shade"></div>
+      <div class="content-shell">
+        <div class="section-topline"><span class="pixel section-number">01 <i>/</i> PROFILE</span><span class="section-coordinate">UNDERGROUND · LEVEL -24</span></div>
+        <div class="about-layout">
+          <div class="about-heading"><p class="tiny-label pixel">A LITTLE ABOUT ME</p><h2 class="pixel">NOT JUST<br><span>ANOTHER</span><br>PLAYER.</h2></div>
+          <div class="about-copy">
+            <p class="lead-copy">I'm Joey, also known as <strong>joeyhqc</strong>.</p>
+            <p>I'm a Minecraft developer interested in server development, custom gameplay, plugins and Skript systems. I like taking an idea and working out how to make it function in-game.</p>
+            <div class="skill-chips"><span>JAVA</span><span>SKRIPT</span><span>PAPER</span><span>HTML / CSS</span><span>JAVASCRIPT</span></div>
+            <a class="inline-link" href="#projects">EXPLORE MY PROJECTS <b>↗</b></a>
+          </div>
+        </div>
+
+        <div class="section-topline section-topline-spaced" id="roles"><span class="pixel section-number">02 <i>/</i> MY MINECRAFT WORLD</span><span class="section-coordinate">SERVERS & COMMUNITIES</span></div>
+        <div class="roles-layout">
+          <div class="section-heading-block"><h2 class="pixel">SERVER<br>LOG<span class="accent-dot">.</span></h2><p>Servers I've worked on, been involved with or followed. Only Kyron SMP is marked as my own project.</p></div>
+          <div class="server-board">
+            <div class="server-row"><span class="server-index">01</span><b>STABLE FFA</b><span class="server-type">FFA</span><span class="server-dot"></span></div>
+            <div class="server-row"><span class="server-index">02</span><b>ORBITALFFA</b><span class="server-type">FFA</span><span class="server-dot"></span></div>
+            <div class="server-row"><span class="server-index">03</span><b>MONSIEURSMP</b><span class="server-type">SMP</span><span class="server-dot"></span></div>
+            <div class="server-row"><span class="server-index">04</span><b>STABLEFFA</b><span class="server-type">FFA</span><span class="server-dot"></span></div>
+            <div class="server-row"><span class="server-index">05</span><b>NOONTIERS</b><span class="server-type">PVP</span><span class="server-dot"></span></div>
+            <div class="server-row server-own"><span class="server-index">06</span><b>KYRONSMP</b><span class="server-type">MY PROJECT</span><span class="server-dot"></span></div>
+          </div>
+        </div>
+
+        <div class="section-topline section-topline-spaced" id="projects"><span class="pixel section-number">03 <i>/</i> THE WORKSHOP</span><span class="section-coordinate">PLUGINS · BUILDS · EXPERIMENTS</span></div>
+        <div class="work-grid">
+          <article class="work-card work-featured"><div class="work-card-top"><span>PROJECT_001</span><span class="work-status">MY SERVER</span></div><div class="work-icon">▣</div><h3 class="pixel">KYRON SMP</h3><p>My own Minecraft SMP project, including server setup, gameplay ideas and community features.</p><div class="work-tags"><span>MINECRAFT</span><span>SMP</span></div></article>
+          <article class="work-card"><div class="work-card-top"><span>PROJECT_002</span><span class="work-status">DEVELOPMENT</span></div><div class="work-icon code-icon">{ }</div><h3 class="pixel">PLUGIN LAB</h3><p>Java, Paper and Skript experiments for custom mechanics, server tools and quality-of-life features.</p><div class="work-tags"><span>JAVA</span><span>PAPER</span><span>SKRIPT</span></div></article>
+          <article class="work-card"><div class="work-card-top"><span>PROJECT_003</span><span class="work-status">IN PROGRESS</span></div><div class="work-icon">◇</div><h3 class="pixel">FFA SYSTEMS</h3><p>Ideas and experiments for FFA gameplay, maps, kits and custom server features.</p><div class="work-tags"><span>FFA</span><span>GAMEPLAY</span></div></article>
+        </div>
+
+        <div class="skills-row"><div><p class="tiny-label pixel">TOOLS IN MY INVENTORY</p><h2 class="pixel">SKILLS<span class="accent-dot">.</span></h2></div><div class="inventory-skills"><span>JAVA</span><span>SKRIPT</span><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>PAPER API</span><span>LUCKPERMS</span><span>FAWE</span></div></div>
+
+        <div class="section-topline section-topline-spaced"><span class="pixel section-number">04 <i>/</i> GALLERY</span><span class="section-coordinate">SCREENSHOTS & NOTES</span></div>
+        <div class="gallery-grid">
+          <figure><img src="https://staticg.sportskeeda.com/editor/2024/02/36a54-17085753523284-1920.jpg" alt="Minecraft plains village screenshot" loading="lazy"><figcaption><span>OVERWORLD</span><small>PLAINS VILLAGE</small></figcaption></figure>
+          <figure><img src="https://t.ctcdn.com.br/l8XBOrmw4RFLTa_iyTmDwq-O1PA%3D/1024x0/smart/filters%3Aformat%28webp%29/i574084.jpeg" alt="Minecraft diamond and redstone cave screenshot" loading="lazy"><figcaption><span>UNDERGROUND</span><small>ORE CAVE</small></figcaption></figure>
+          <figure class="gallery-placeholder"><div class="gallery-plus pixel">+</div><figcaption><span>YOUR BUILDS</span><small>MORE SCREENSHOTS SOON</small></figcaption></figure>
+        </div>
+
+        <div class="journey-panel" id="journey"><div><p class="tiny-label pixel">05 / DEVELOPMENT LOG</p><h2 class="pixel">ALWAYS<br>LEARNING<span class="accent-dot">.</span></h2></div><div class="journey-items"><div><span class="journey-marker"></span><p class="journey-title">SERVER DEVELOPMENT</p><p class="journey-description">Learning how servers, plugins and configuration fit together.</p></div><div><span class="journey-marker"></span><p class="journey-title">CUSTOM FEATURES</p><p class="journey-description">Experimenting with Skript, Java and custom gameplay systems.</p></div><div><span class="journey-marker"></span><p class="journey-title">WHAT'S NEXT</p><p class="journey-description">More projects, screenshots and code will be added as they develop.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="fun-world" id="fun">
+      <div class="fun-inner">
+        <div class="section-topline"><span class="pixel section-number">06 <i>/</i> FUN</span><span class="section-coordinate">A SMALL BLOCK-BUILDING BREAK</span></div>
+        <div class="fun-heading"><div><p class="tiny-label pixel">CREATIVE MODE</p><h2 class="pixel">PLACE<br>SOME BLOCKS<span class="accent-dot">.</span></h2><p>Choose a block from your hotbar, then click a slot to place it.</p></div><div class="fun-counter"><span class="pixel">BLOCKS PLACED</span><b id="block-count">0</b></div></div>
+        <div class="builder-shell">
+          <div class="builder-top"><span class="pixel">joeyhqc's mini build</span><span>CREATIVE INVENTORY <i>●</i></span></div>
+          <div class="build-grid" id="build-grid" aria-label="Block building grid"></div>
+          <div class="hotbar" role="group" aria-label="Choose a block">
+            <button class="block-choice selected" data-block="grass" aria-label="Grass block"><i class="block-texture grass-texture"></i><small>1</small></button>
+            <button class="block-choice" data-block="stone" aria-label="Stone block"><i class="block-texture stone-texture"></i><small>2</small></button>
+            <button class="block-choice" data-block="oak" aria-label="Oak planks"><i class="block-texture oak-texture"></i><small>3</small></button>
+            <button class="block-choice" data-block="diamond" aria-label="Diamond ore"><i class="block-texture diamond-texture"></i><small>4</small></button>
+            <button class="block-choice" data-block="glass" aria-label="Glass block"><i class="block-texture glass-texture"></i><small>5</small></button>
+            <button class="reset-build pixel" id="reset-build">RESET</button>
+          </div>
+          <p class="builder-tip">TIP: CLICK A BLOCK AGAIN TO REMOVE IT · NUMBER KEYS 1–5 SELECT BLOCKS</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-world" id="contact">
+      <div class="contact-inner">
+        <div class="section-topline"><span class="pixel section-number">07 <i>/</i> CONTACT</span><span class="section-coordinate">END PORTAL ROOM</span></div>
+        <div class="contact-layout"><div><p class="tiny-label pixel">FIND ME ONLINE</p><h2 class="pixel">LET'S<br>CONNECT<span class="accent-dot">.</span></h2><p class="contact-description">Minecraft, development or project ideas — here's where my links will live.</p></div><div class="contact-links"><a href="#contact" class="contact-link placeholder-link"><span>GITHUB</span><small>ADD PROFILE LINK</small><b>↗</b></a><a href="#contact" class="contact-link placeholder-link"><span>DISCORD</span><small>ADD SERVER OR USER LINK</small><b>↗</b></a><a href="#contact" class="contact-link placeholder-link"><span>SOCIALS</span><small>ADD SOCIAL LINKS</small><b>↗</b></a></div></div>
+        <div class="github-note"><span class="pixel">GITHUB REPOSITORIES</span><p>Your repository links can be added here when your GitHub profile is ready.</p></div>
+      </div>
+    </section>
+
+    <section class="void-world" id="orbit" aria-label="Orbit ending"><div class="void-content"><p class="pixel void-coordinate">YOU REACHED THE END</p><h2 class="pixel">ORBIT</h2><p class="void-subtitle">JOEYHQC · MINECRAFT DEVELOPER</p><a class="back-to-top pixel" href="#home">↑ RETURN TO SPAWN</a></div><footer class="void-footer"><span>© <span id="year"></span> JOEYHQC</span><span>BUILT BLOCK BY BLOCK</span><span>THE VOID · Y: -64</span></footer></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
